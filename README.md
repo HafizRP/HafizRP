@@ -76,7 +76,7 @@ Current Focus: Backend APIs, LLM integration (aimanager), and web apps
 | :--- | :--- | :--- | :---: | :---: |
 | [**grossmart**](https://github.com/HafizRP/grossmart) | Personal project repository | `PHP` | ⭐ 0 | `2026-12-07` |
 | [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. | `Blade` | ⭐ 0 | `2026-11-12` |
-| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | ⭐ 0 | `2026-11-28` |
+| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | ⭐ 0 | `2026-12-11` |
 | [**petdiagnose**](https://github.com/HafizRP/petdiagnose) | Personal project repository | `Dart` | ⭐ 1 | `2026-10-09` |
 | [**todolistapp.github.io**](https://github.com/HafizRP/todolistapp.github.io) | To Do List app | `HTML` | ⭐ 0 | `2026-10-09` |
 <!-- REPOS-END -->
