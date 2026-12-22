@@ -2,7 +2,7 @@ name: Sync Public Repositories
 
 on:
   schedule:
-    # Run everyday at 00:00 UTC
+    # Run daily at 00:00 UTC
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
@@ -12,29 +12,35 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: sync-repos
+  cancel-in-progress: false
+
 jobs:
   sync-repos:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.11"
 
-      - name: Fetch Repositories & Update README
+      - name: Update README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_repos.py
 
-      - name: Commit & Push Changes
+      - name: Commit and push
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          if git diff --staged --quiet; then
-            echo "No repo changes detected."
+          if git diff --cached --quiet; then
+            echo "No repository changes detected."
           else
-            git commit -m "chore(readme): auto-sync latest repositories via API"
+            git commit -m "chore(readme): sync latest repositories"
             git push
           fi

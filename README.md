@@ -1,15 +1,13 @@
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=22C55E&center=true&vCenter=true&width=560&lines=%24+whoami;%3E+Hafiz+%7C+Backend+%26+Full-Stack+Developer;%24+cat+stack.txt;%3E+Go%2C+TypeScript%2C+PHP%2C+Python;%24+cat+status.txt;%3E+Building+APIs+%26+Web+Applications" alt="Terminal Header" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=22C55E&center=true&vCenter=true&width=560&lines=%24+whoami;%3E+Hafiz+%7C+Backend+%26+Full-Stack+Developer;%24+cat+stack.txt;%3E+Go%2C+TypeScript%2C+PHP%2C+Python;%24+cat+status.txt;%3E+Building+APIs+%26+Web+Applications" alt="Hafiz — Backend and Full-Stack Developer. Go, TypeScript, PHP, Python. Building APIs and web applications." />
+  <p>
+    Hi, I'm <strong>Hafiz</strong> — a Backend &amp; Full-Stack Developer building reliable APIs and web applications.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-22C55E?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status: Open to Work" />
+    <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Full--Stack-00ADD8?style=for-the-badge&logo=buffer&logoColor=white" alt="Focus: Backend and Full-Stack" />
+  </p>
 </div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-22C55E?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status" />
-  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Full--Stack-00ADD8?style=for-the-badge&logo=buffer&logoColor=white" alt="Focus" />
-</div>
-
-<br />
 
 ```zsh
 ┌──(hafiz㉿dev)-[~]
@@ -17,24 +15,15 @@
 ```
 ```yaml
 Role: Backend & Full-Stack Developer
-Languages: Go, TypeScript, JavaScript, PHP, Python, Dart
-Frameworks: Express, Fastify, NestJS, Laravel, Vue.js, Flutter
-Databases: PostgreSQL, MySQL
-DevOps & Tools: Docker, Git, Linux
-Current Focus: Backend APIs, LLM integration (aimanager), and web apps
+Focus: Backend APIs, LLM gateway infrastructure, and web applications
+Currently: Building aimanager — a unified LLM gateway
 ```
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=HafizRP&label=profile_views&color=10b981&style=flat-square" alt="Profile Views" />
-</div>
-
-<br />
 
 ---
 
-### 🛠 Tech Stack
+### Tech Stack
 
-#### 🔹 Languages
+**Languages**
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -43,7 +32,7 @@ Current Focus: Backend APIs, LLM integration (aimanager), and web apps
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-#### 🔹 Frameworks & Libraries
+**Frameworks & Libraries**
 
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
@@ -52,7 +41,7 @@ Current Focus: Backend APIs, LLM integration (aimanager), and web apps
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-#### 🔹 Databases & Tools
+**Databases & Tools**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -60,48 +49,52 @@ Current Focus: Backend APIs, LLM integration (aimanager), and web apps
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-#### 🔹 Engineering & Architectural Practices
-
-![RESTful APIs](https://img.shields.io/badge/Architecture-RESTful%20APIs%20%7C%20MVC-1E293B?style=flat-square)
-![Database Design](https://img.shields.io/badge/Databases-Relational%20Schema%20%7C%20Migrations%20%7C%20ORM-1E293B?style=flat-square)
-![Auth & Security](https://img.shields.io/badge/Security-JWT%20%7C%20RBAC%20%7C%20Input%20Validation-1E293B?style=flat-square)
-![Containers](https://img.shields.io/badge/Delivery-Dockerization%20%7C%20Git%20Workflow-1E293B?style=flat-square)
+**Engineering practices:** RESTful APIs · relational schema design & migrations · JWT auth & RBAC · input validation · Dockerized delivery
 
 ---
 
-### 🚀 Recent Repositories
+### Featured Projects
 
+- **[aimanager](https://github.com/HafizRP/aimanager)** — Unified LLM gateway with smart model routing, token quota, and FinOps management. `Go` · [Live](https://aimanager.b14.my.id)
+- **[swap-hub](https://github.com/HafizRP/swap-hub)** — Peer-to-peer skill exchange, project management, and real-time workspace platform for students. `Laravel 12` · `Livewire 3` · `Laravel Reverb`
+
+---
+
+### Recent Repositories
+
+<!-- Auto-synced daily by .github/workflows/sync-repos.yml -->
 <!-- REPOS-START -->
-| Repository | Description | Primary Stack | Stars | Updates |
-| :--- | :--- | :--- | :---: | :---: |
-| [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. | `Blade` | ⭐ 0 | `2026-10-05` |
-| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | ⭐ 0 | `2026-10-04` |
-| [**routinecraft**](https://github.com/HafizRP/routinecraft) | Personal project repository | `HTML` | ⭐ 0 | `2026-09-23` |
-| [**agentsight**](https://github.com/HafizRP/agentsight) | Personal project repository | `Go` | ⭐ 0 | `2026-09-23` |
-| [**hoonian**](https://github.com/HafizRP/hoonian) | Personal project repository | `HTML` | ⭐ 0 | `2026-07-19` |
+| Repository | Description | Primary Stack | Last Push |
+| :--- | :--- | :--- | :---: |
+| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | `2026-12-22` |
+| [**grossmart**](https://github.com/HafizRP/grossmart) | Personal project | `PHP` | `2026-12-07` |
+| [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. · [Live](https://swaphub.b14.my.id) | `Blade` | `2026-11-12` |
+| [**todolistapp.github.io**](https://github.com/HafizRP/todolistapp.github.io) | To Do List app | `HTML` | `2026-10-09` |
+| [**portofolio-app**](https://github.com/HafizRP/portofolio-app) | Personal project | `JavaScript` | `2026-10-09` |
 <!-- REPOS-END -->
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=HafizRP&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HafizRP&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HafizRP&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
 ---
 
-### 📬 Connect With Me
+### GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/HafizRP"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/hafizrp"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hafizrahmadputra213@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=HafizRP&show_icons=true&hide_border=true&include_all_commits=true&title_color=22C55E&icon_color=22C55E&text_color=C9D1D9&bg_color=0D1117&border_color=30363D" alt="Hafiz's GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=HafizRP&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=22C55E&fire=22C55E&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=22C55E&sideLabels=22C55E&dates=8B949E" alt="Hafiz's GitHub contribution streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HafizRP&layout=compact&hide_border=true&langs_count=8&title_color=22C55E&text_color=C9D1D9&bg_color=0D1117&border_color=30363D" alt="Most used languages" />
+</p>
+
+---
+
+### Connect
+
+<p align="center">
+  <a href="https://github.com/HafizRP"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: HafizRP" /></a>
+  <a href="https://linkedin.com/in/hafizrp"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: hafizrp" /></a>
+  <a href="mailto:hafizrahmadputra213@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hafiz" /></a>
 </p>
 
 <p align="center">
-  <i>💡 Open for backend & full-stack opportunities, technical collaboration, and open-source contributions.</i>
+  <i>Open to backend &amp; full-stack opportunities, technical collaboration, and open-source contributions.</i>
 </p>
