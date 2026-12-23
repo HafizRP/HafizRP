@@ -66,11 +66,11 @@ Currently: Building aimanager — a unified LLM gateway
 <!-- REPOS-START -->
 | Repository | Description | Primary Stack | Last Push |
 | :--- | :--- | :--- | :---: |
-| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | `2026-12-22` |
-| [**grossmart**](https://github.com/HafizRP/grossmart) | Personal project | `PHP` | `2026-12-07` |
-| [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. · [Live](https://swaphub.b14.my.id) | `Blade` | `2026-11-12` |
-| [**todolistapp.github.io**](https://github.com/HafizRP/todolistapp.github.io) | To Do List app | `HTML` | `2026-10-09` |
-| [**portofolio-app**](https://github.com/HafizRP/portofolio-app) | Personal project | `JavaScript` | `2026-10-09` |
+| [**todolistapp.github.io**](https://github.com/HafizRP/todolistapp.github.io) | Simple to-do list web app built with HTML, CSS, and JavaScript. | `HTML` | `2026-12-23` |
+| [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. · [Live](https://swaphub.b14.my.id) | `Blade` | `2026-12-23` |
+| [**grossmart**](https://github.com/HafizRP/grossmart) | Sistem kasir (POS) & pembukuan mandiri untuk toko kelontong — Laravel, React, Inertia, PWA. | `PHP` | `2026-12-23` |
+| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | `2026-12-23` |
+| [**project-authorization-nodejs**](https://github.com/HafizRP/project-authorization-nodejs) | Vue.js authorization practice project (work in progress). | `Vue` | `2026-12-23` |
 <!-- REPOS-END -->
 
 ---
