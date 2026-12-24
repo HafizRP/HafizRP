@@ -66,11 +66,11 @@ Currently: Building aimanager — a unified LLM gateway
 <!-- REPOS-START -->
 | Repository | Description | Primary Stack | Last Push |
 | :--- | :--- | :--- | :---: |
-| [**todolistapp.github.io**](https://github.com/HafizRP/todolistapp.github.io) | Simple to-do list web app built with HTML, CSS, and JavaScript. | `HTML` | `2026-12-23` |
+| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | `2026-12-24` |
 | [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. · [Live](https://swaphub.b14.my.id) | `Blade` | `2026-12-23` |
-| [**grossmart**](https://github.com/HafizRP/grossmart) | Sistem kasir (POS) & pembukuan mandiri untuk toko kelontong — Laravel, React, Inertia, PWA. | `PHP` | `2026-12-23` |
-| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | `2026-12-23` |
-| [**project-authorization-nodejs**](https://github.com/HafizRP/project-authorization-nodejs) | Vue.js authorization practice project (work in progress). | `Vue` | `2026-12-23` |
+| [**covid-impact-analysis**](https://github.com/HafizRP/covid-impact-analysis) | Python data analysis of COVID-19 impact using raw CSV data and analysis functions. | `Python` | `2026-12-23` |
+| [**inventory-app**](https://github.com/HafizRP/inventory-app) | Inventory management web app built with AdonisJS, Vue, and PostgreSQL. | `TypeScript` | `2026-12-23` |
+| [**express-sequelize-ts**](https://github.com/HafizRP/express-sequelize-ts) | Express + Sequelize REST API practice project written in TypeScript. | `TypeScript` | `2026-12-23` |
 <!-- REPOS-END -->
 
 ---
