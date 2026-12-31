@@ -66,8 +66,8 @@ Currently: Building aimanager — a unified LLM gateway
 <!-- REPOS-START -->
 | Repository | Description | Primary Stack | Last Push |
 | :--- | :--- | :--- | :---: |
-| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | `2026-12-27` |
-| [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. · [Live](https://swaphub.b14.my.id) | `Blade` | `2026-12-23` |
+| [**swap-hub**](https://github.com/HafizRP/swap-hub) | Collaborative peer-to-peer skill exchange, project management, and real-time workspace platform for students built with Laravel 12, Livewire 3, Tailwind CSS & Laravel Reverb. · [Live](https://swaphub.b14.my.id) | `Blade` | `2026-12-31` |
+| [**aimanager**](https://github.com/HafizRP/aimanager) | ⚡ AI Manager — Unified LLM Gateway, Smart Model Router, Token Quota & FinOps Management (https://aimanager.b14.my.id) | `Go` | `2026-12-31` |
 | [**covid-impact-analysis**](https://github.com/HafizRP/covid-impact-analysis) | Python data analysis of COVID-19 impact using raw CSV data and analysis functions. | `Python` | `2026-12-23` |
 | [**inventory-app**](https://github.com/HafizRP/inventory-app) | Inventory management web app built with AdonisJS, Vue, and PostgreSQL. | `TypeScript` | `2026-12-23` |
 | [**express-sequelize-ts**](https://github.com/HafizRP/express-sequelize-ts) | Express + Sequelize REST API practice project written in TypeScript. | `TypeScript` | `2026-12-23` |
